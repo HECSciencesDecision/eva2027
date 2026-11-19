@@ -9,6 +9,10 @@ We are pleased to announce that two one-day workshops will be organized just bef
 - Workshop 1: *Extremal statistical learning* (Lead organizer:  [Sebastian Engelke](https://sengelke.com/))
 - Workshop 2: *Amortized simulation-based inference*. (Lead organizer: [Raphaël Huser](https://cemse.kaust.edu.sa/profiles/raphael-huser))
 
+## Amortized Simulation-Based Inference Methods for Extremes
+
+Statistical inference for complex extreme-value models, particularly those used to characterize spatial extremes, is often computationally challenging due to intractable likelihoods in high-dimensions. Neural simulation-based inference (SBI) offers a powerful alternative to classical likelihood-based approaches by leveraging neural networks trained on simulated data to enable fast, amortized inference. This workshop will provide an introduction to the methodological foundations and practical implementation of neural SBI, with a particular emphasis on extreme-value applications, through lectures and hands-on computer labs. It will cover the fundamentals of neural networks, decision-theoretic concepts relevant to SBI, neural Bayes estimators for point estimation, and neural posterior estimators for full Bayesian inference. Particular attention will be devoted to spatial extreme-value models, including max-stable processes for block maxima and peaks-over-threshold models, as well as neural architectures designed to accommodate irregularly spaced observations, censored observations, and missing data. The methods will be illustrated through practical examples using the **R** interface of the Julia software package `NeuralEstimators`. Participants will learn how to construct, train, and validate neural estimators, and how to exploit amortization to perform computationally efficient inference for challenging extreme-value models. 
+
 # Keynotes
 
 
