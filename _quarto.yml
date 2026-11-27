@@ -21,6 +21,8 @@ website:
         href: program.qmd
       - text: "Data challenge"
         href: datachallenge.qmd
+      - text: "Awards"
+        href: awards.qmd
       - text: About
         menu:
           - text: "Committees"
