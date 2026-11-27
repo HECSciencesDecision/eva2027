@@ -5,13 +5,13 @@ pagetitle: "Awards"
 
 ## Best student paper award {#paper}
 
-This competition is open to anyone who is a current student or has completed their PhD in the last three years(from June 2024 onwards). To enter, please go to the “Abstract Submission” page and submit your abstract, and make sure to check the form asking you whether you wish to enter student paper competition. 
+This competition is open to anyone who is a current student or has completed their PhD in the last three years(from June 2024 onwards). To enter, please go to the [“Abstract Submission” page](https://forms.gle/B71fvMvvwcsrK1gi8) and submit your abstract, and make sure to check the form asking you whether you wish to enter student paper competition. 
 
 Those invited to participate in the best student paper session will receive an email and a request to submit their full paper approximately one month ahead of the conference. The committee is chaired by Professor Rafal Kulik (editor of Extremes) and the winner will be invited to submit their paper to Extremes. The best paper award is sponsored by Springer.
 
 ## Best poster award {#poster}
 
-This competition is open to any participant in the conference poster session who is a current student or has completed their PhD in the last three years (from June 2024 onwards). To enter, please submit your abstract; the form will ask whether you would like to enter the poster competition. 
+This competition is open to any participant in the conference poster session who is a current student or has completed their PhD in the last three years (from June 2024 onwards). To enter, please submit your abstract using the [“Abstract Submission” page](https://forms.gle/B71fvMvvwcsrK1gi8); the form will ask whether you would like to enter the poster competition. 
 
 If your abstract is accepted for the poster session, you will receive an email providing instructions on how to confirm your eligibility for the competition. You will also be asked to submit your poster approximately one week in advance of the conference. This is to allow the prize committee to view the posters in advance of the conference itself.
 
