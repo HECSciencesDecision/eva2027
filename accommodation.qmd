@@ -18,10 +18,11 @@ Please note that [Montreal International Jazz Festival](https://montrealjazzfest
 We have arranged deals with hotels and student dormitories to offer EVA participants with discounts and affordable options for early career researchers. 
 
 <!--
-We are also currently negotiating with [Campus1 Montreal](https://campus1mtl.ca/montreal-student-housing/).
+Other than the ones listed above, there is also student accommodation (studios and appartments with two rooms and[Campus1 Montreal](https://campus1mtlshortstays.ca/).
 -->
 
-There are also [numerous hostels, hotels and bed and breakfasts close to downtown](https://www.mtl.org/en/Accommodations?prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B0%5D=Downtown&prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B1%5D=Les%20Quartiers%20du%20Canal&prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B2%5D=Mount%20Royal%2C%20Outremont%20and%20Westmount&prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B3%5D=Old%20Montr%C3%A9al%20and%20Old%20Port).
+
+We have discount codes for the following accommodations (student dorm rooms, studios and hotels): 
 
 <details>
 <summary>Le Nouvel Hôtel [(website)](https://www.lenouvelhotel.com/)
@@ -101,3 +102,6 @@ All locations are cashless: you can only pay by Interac or other major credit ca
 </details>
 
 
+There are also [numerous hostels, hotels and bed and breakfasts close to downtown](https://www.mtl.org/en/Accommodations?prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B0%5D=Downtown&prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B1%5D=Les%20Quartiers%20du%20Canal&prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B2%5D=Mount%20Royal%2C%20Outremont%20and%20Westmount&prod_en_random%5BrefinementList%5D%5B_filter_product_neighbourhoods%5D%5B3%5D=Old%20Montr%C3%A9al%20and%20Old%20Port).
+
+- [Campus1 Montréal](https://campus1mtlshortstays.ca/) offers studios and two bedrooms flats with shared bathroom accommodations during the summer.

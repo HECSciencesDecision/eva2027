@@ -9,11 +9,10 @@ pagetitle: "Data challenge"
 The data challenge for the Extreme Value Analysis 2027 conference is organized in collaboration with the [International Air Transport Association (IATA)](https://www.iata.org/), headquartered in Montréal. It consists of three prediction tasks related to the estimation of the extremal characteristics of in-flight turbulence events experienced by transatlantic flights.
 
 
-Registration will open soon!
 
 ### Instructions
 
-- Participating teams must register via the Microsoft form (the link can be found at the end of the PDF containing the description of the challenge and the instructions) before January 31st, 2027. The maximum team size is 10. 
+- Participating teams must register via the Microsoft form (the link can be found at the end of the [PDF containing the description of the challenge](files/EVA2027_datachallenge_instructions.pdf) and the instructions) before February 28th, 2027. The maximum team size is 10. 
 - Upon registering via the form, all participating team members will have to sign an electronic non-disclosure agreement (NDA) with IATA, who own the rights to the data, in order to participate in the challenge. 
 - After all participants have e-signed the NDA, the challenge organisers will share within a week time the dataset via email with the corresponding team member.
 - Teams will be invited to submit preliminary predictions before May 1st, 2027 by sending the four parquet files in a ZIP file by email to Jordan Richards. All teams who submitted will then receive a preliminary ranking in the following week, for both the individual tasks and the overall aggregated score. 

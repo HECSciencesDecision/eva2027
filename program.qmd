@@ -6,8 +6,13 @@ pagetitle: "Program"
 
 We are pleased to announce that two one-day workshops will be organized just before the conference on July 3rd and 4th.
 
-- Workshop 1: *Extremal statistical learning* (Lead organizer:  [Sebastian Engelke](https://sengelke.com/))
-- Workshop 2: *Amortized simulation-based inference*. (Lead organizer: [Raphaël Huser](https://cemse.kaust.edu.sa/profiles/raphael-huser))
+- Workshop 1: *Extremal statistical learning* (Lead organizer:  [Sebastian Engelke](https://sengelke.com/), with Nicola Gnecco and Olivier Pasche)
+- Workshop 2: *Amortized simulation-based inference*. (Lead organizer: [Raphaël Huser](https://cemse.kaust.edu.sa/profiles/raphael-huser), with Dan Leonte and Lambert De Monte)
+
+
+## Extremal statistical learning
+
+This short course explores the interplay between statistical learning and the analysis of extreme events, highlighting how ideas and methods from these two fields can complement and enrich each other. On the one hand, recent advances in machine learning and artificial intelligence have opened up new possibilities for modelling extreme events. Flexible methods such as random forests and neural networks allow us to move beyond classical parametric assumptions and capture complex, nonlinear relationships in extreme value models. We will discuss how these tools can be used for tasks such as extreme quantile and expectile regression, as well as more general problems in modelling extreme events. On the other hand, machine learning methods often struggle when making predictions beyond the range of the training data. Such extrapolation and out-of-distribution challenges arise naturally in regression, classification, and generative AI, particularly when dealing with rare or previously unobserved events. We will explore how extreme value theory can provide a principled framework for addressing these challenges, offering theoretical insights and statistical tools to improve extrapolation, prediction, and distributional modelling. Throughout the course, we will combine methodological developments with practical examples and demonstrations using existing **R** and Python packages, enabling participants to apply the presented methods to real-world problems.
 
 ## Amortized Simulation-Based Inference Methods for Extremes
 

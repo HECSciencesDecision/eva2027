@@ -40,5 +40,5 @@ Satellite courses will take place on Saturday, July 3rd and Sunday, July 4th.
 - 27/11/2026: [Abstract submission now open](https://forms.gle/B71fvMvvwcsrK1gi8).
 - 23/10/2026: Links for accommodation now available.
 - 21/10/2026: We are pleased to announce that there will be a summer school comprising two workshops on July 3-4, taught by Sebastian Engelke and Raphaël Huser. [More details here](program.qmd).
-- 13/10/2026: The data challenge is ready to ship, but registration needs to wait for some legal paperwork. Thanks for your patience.
+- 13/10/2026: The [data challenge](datachallenge.qmd) is now online, but data availability is still pending legal agreements with IATA.
 - 06/10/2026: Partial information about keynotes and invited talks now available online.
