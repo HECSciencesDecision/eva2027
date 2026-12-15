@@ -50,3 +50,9 @@ $link-color: $heccyan;
 $link-hover-color: $gray-400;
 $callout-color-note: $heccyan;
 
+
+/*-- scss:rules --*/
+
+.navbar-nav .dropdown-menu {
+  font-size: 1.2rem;
+}

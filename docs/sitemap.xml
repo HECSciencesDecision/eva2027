@@ -2,31 +2,35 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://eva2027.github.io/index.html</loc>
-    <lastmod>2026-12-02T16:43:36.090Z</lastmod>
+    <lastmod>2026-12-05T20:11:22.736Z</lastmod>
   </url>
   <url>
     <loc>https://eva2027.github.io/awards.html</loc>
     <lastmod>2026-12-02T15:15:56.377Z</lastmod>
   </url>
   <url>
-    <loc>https://eva2027.github.io/program.html</loc>
-    <lastmod>2026-12-02T16:34:40.776Z</lastmod>
+    <loc>https://eva2027.github.io/summerschool.html</loc>
+    <lastmod>2026-12-15T17:49:05.129Z</lastmod>
   </url>
   <url>
-    <loc>https://eva2027.github.io/sponsors.html</loc>
-    <lastmod>2026-12-11T15:47:31.005Z</lastmod>
-  </url>
-  <url>
-    <loc>https://eva2027.github.io/venue.html</loc>
-    <lastmod>2026-09-13T17:38:25.325Z</lastmod>
+    <loc>https://eva2027.github.io/accommodation.html</loc>
+    <lastmod>2026-12-02T17:58:20.874Z</lastmod>
   </url>
   <url>
     <loc>https://eva2027.github.io/history.html</loc>
     <lastmod>2026-09-04T23:10:50.355Z</lastmod>
   </url>
   <url>
-    <loc>https://eva2027.github.io/accommodation.html</loc>
-    <lastmod>2026-12-02T17:58:20.874Z</lastmod>
+    <loc>https://eva2027.github.io/venue.html</loc>
+    <lastmod>2026-09-13T17:38:25.325Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eva2027.github.io/sponsors.html</loc>
+    <lastmod>2026-12-11T15:47:31.005Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eva2027.github.io/program.html</loc>
+    <lastmod>2026-12-15T17:49:10.610Z</lastmod>
   </url>
   <url>
     <loc>https://eva2027.github.io/datachallenge.html</loc>

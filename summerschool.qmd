@@ -1,0 +1,23 @@
+---
+pagetitle: "Program"
+---
+
+# Summer school {#short-courses}
+
+We are pleased to announce that two one-day courses will be organized just before the conference on July 3rd and 4th. Thanks to a generous sponsorship from the [ISM](https://ism.uqam.ca/?language=default), registration will be free of charge for graduate students. 
+
+
+
+- *Amortized simulation-based inference* (Saturday, July 3rd): (Lead organizer: [Raphaël Huser](https://cemse.kaust.edu.sa/profiles/raphael-huser), with Dan Leonte and Lambert De Monte).
+- *Extremal statistical learning* (Sunday July 4th):  (Lead organizer: [Sebastian Engelke](https://sengelke.com/), with Nicola Gnecco and Olivier Pasche).
+
+
+## Amortized Simulation-Based Inference Methods for Extremes
+
+Statistical inference for complex extreme-value models, particularly those used to characterize spatial extremes, is often computationally challenging due to intractable likelihoods in high-dimensions. Neural simulation-based inference (SBI) offers a powerful alternative to classical likelihood-based approaches by leveraging neural networks trained on simulated data to enable fast, amortized inference. This workshop will provide an introduction to the methodological foundations and practical implementation of neural SBI, with a particular emphasis on extreme-value applications, through lectures and hands-on computer labs. It will cover the fundamentals of neural networks, decision-theoretic concepts relevant to SBI, neural Bayes estimators for point estimation, and neural posterior estimators for full Bayesian inference. Particular attention will be devoted to spatial extreme-value models, including max-stable processes for block maxima and peaks-over-threshold models, as well as neural architectures designed to accommodate irregularly spaced observations, censored observations, and missing data. The methods will be illustrated through practical examples using the **R** interface of the Julia software package `NeuralEstimators`. Participants will learn how to construct, train, and validate neural estimators, and how to exploit amortization to perform computationally efficient inference for challenging extreme-value models. 
+
+
+## Extremal statistical learning
+
+This short course explores the interplay between statistical learning and the analysis of extreme events, highlighting how ideas and methods from these two fields can complement and enrich each other. On the one hand, recent advances in machine learning and artificial intelligence have opened up new possibilities for modelling extreme events. Flexible methods such as random forests and neural networks allow us to move beyond classical parametric assumptions and capture complex, nonlinear relationships in extreme value models. We will discuss how these tools can be used for tasks such as extreme quantile and expectile regression, as well as more general problems in modelling extreme events. On the other hand, machine learning methods often struggle when making predictions beyond the range of the training data. Such extrapolation and out-of-distribution challenges arise naturally in regression, classification, and generative AI, particularly when dealing with rare or previously unobserved events. We will explore how extreme value theory can provide a principled framework for addressing these challenges, offering theoretical insights and statistical tools to improve extrapolation, prediction, and distributional modelling. Throughout the course, we will combine methodological developments with practical examples and demonstrations using existing **R** and Python packages, enabling participants to apply the presented methods to real-world problems.
+

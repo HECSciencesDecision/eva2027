@@ -41,7 +41,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-46efe09668ebc370879797787cce8843.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-72a0e81b37f79a69affdae2be7e06818.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,10 +102,21 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./accommodation.html"> 
 <span class="menu-text">Accommodation and travel</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./program.html" aria-current="page"> 
-<span class="menu-text">Program</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-program" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Program</span>
+    </a>
+    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-program">    
+        <li>
+    <a class="dropdown-item" href="./program.html">
+ <span class="dropdown-text">Overview</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./summerschool.html">
+ <span class="dropdown-text">Summer school</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./datachallenge.html"> 
 <span class="menu-text">Data challenge</span></a>
@@ -152,20 +163,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <section id="short-courses" class="level1">
-<h1>Short courses</h1>
-<p>We are pleased to announce that two one-day workshops will be organized just before the conference on July 3rd and 4th.</p>
+<h1>Summer school</h1>
+<p>Two one-day courses will be organized just before the conference on July 3rd and 4th.</p>
 <ul>
-<li>Workshop 1: <em>Extremal statistical learning</em> (Lead organizer: <a href="https://sengelke.com/">Sebastian Engelke</a>, with Nicola Gnecco and Olivier Pasche)</li>
-<li>Workshop 2: <em>Amortized simulation-based inference</em>. (Lead organizer: <a href="https://cemse.kaust.edu.sa/profiles/raphael-huser">Raphaël Huser</a>, with Dan Leonte and Lambert De Monte)</li>
+<li><em>Amortized simulation-based inference</em> (Saturday, July 3rd): (Lead organizer: <a href="https://cemse.kaust.edu.sa/profiles/raphael-huser">Raphaël Huser</a>, with Dan Leonte and Lambert De Monte).</li>
+<li><em>Extremal statistical learning</em> (Sunday July 4th): (Lead organizer: <a href="https://sengelke.com/">Sebastian Engelke</a>, with Nicola Gnecco and Olivier Pasche).</li>
 </ul>
-<section id="extremal-statistical-learning" class="level2">
-<h2 class="anchored" data-anchor-id="extremal-statistical-learning">Extremal statistical learning</h2>
-<p>This short course explores the interplay between statistical learning and the analysis of extreme events, highlighting how ideas and methods from these two fields can complement and enrich each other. On the one hand, recent advances in machine learning and artificial intelligence have opened up new possibilities for modelling extreme events. Flexible methods such as random forests and neural networks allow us to move beyond classical parametric assumptions and capture complex, nonlinear relationships in extreme value models. We will discuss how these tools can be used for tasks such as extreme quantile and expectile regression, as well as more general problems in modelling extreme events. On the other hand, machine learning methods often struggle when making predictions beyond the range of the training data. Such extrapolation and out-of-distribution challenges arise naturally in regression, classification, and generative AI, particularly when dealing with rare or previously unobserved events. We will explore how extreme value theory can provide a principled framework for addressing these challenges, offering theoretical insights and statistical tools to improve extrapolation, prediction, and distributional modelling. Throughout the course, we will combine methodological developments with practical examples and demonstrations using existing <strong>R</strong> and Python packages, enabling participants to apply the presented methods to real-world problems.</p>
-</section>
-<section id="amortized-simulation-based-inference-methods-for-extremes" class="level2">
-<h2 class="anchored" data-anchor-id="amortized-simulation-based-inference-methods-for-extremes">Amortized Simulation-Based Inference Methods for Extremes</h2>
-<p>Statistical inference for complex extreme-value models, particularly those used to characterize spatial extremes, is often computationally challenging due to intractable likelihoods in high-dimensions. Neural simulation-based inference (SBI) offers a powerful alternative to classical likelihood-based approaches by leveraging neural networks trained on simulated data to enable fast, amortized inference. This workshop will provide an introduction to the methodological foundations and practical implementation of neural SBI, with a particular emphasis on extreme-value applications, through lectures and hands-on computer labs. It will cover the fundamentals of neural networks, decision-theoretic concepts relevant to SBI, neural Bayes estimators for point estimation, and neural posterior estimators for full Bayesian inference. Particular attention will be devoted to spatial extreme-value models, including max-stable processes for block maxima and peaks-over-threshold models, as well as neural architectures designed to accommodate irregularly spaced observations, censored observations, and missing data. The methods will be illustrated through practical examples using the <strong>R</strong> interface of the Julia software package <code>NeuralEstimators</code>. Participants will learn how to construct, train, and validate neural estimators, and how to exploit amortization to perform computationally efficient inference for challenging extreme-value models.</p>
-</section>
+<p>See <a href="./summerschool.html">the Summer school webpage</a> for more details.</p>
 </section>
 <section id="keynotes" class="level1">
 <h1>Keynotes</h1>
@@ -183,39 +187,39 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
       // Create table-specific functions using external factory
-      const tableFns_5dbolea5m2vulelw7oq3 = TinyTable.createTableFunctions("tinytable_5dbolea5m2vulelw7oq3");
+      const tableFns_hvm3fio3vqez5vdvi3j5 = TinyTable.createTableFunctions("tinytable_hvm3fio3vqez5vdvi3j5");
       // tinytable span after
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(35, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(33, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(31, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(29, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(27, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(25, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(23, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(21, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(19, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(17, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(15, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(13, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(11, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(9, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(7, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(5, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(3, 1, 1, 3) })
-      window.addEventListener('load', function () { tableFns_5dbolea5m2vulelw7oq3.spanCell(1, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(35, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(33, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(31, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(29, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(27, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(25, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(23, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(21, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(19, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(17, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(15, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(13, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(11, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(9, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(7, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(5, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(3, 1, 1, 3) })
+      window.addEventListener('load', function () { tableFns_hvm3fio3vqez5vdvi3j5.spanCell(1, 1, 1, 3) })
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '36', j: 1 }, { i: '36', j: 2 }, { i: '36', j: 3 } ], css_id: 'tinytable_css_v7fdnsubnslrgqyspf40',}, 
-          { positions: [ { i: '1', j: 1 }, { i: '3', j: 1 }, { i: '5', j: 1 }, { i: '7', j: 1 }, { i: '9', j: 1 }, { i: '11', j: 1 }, { i: '13', j: 1 }, { i: '15', j: 1 }, { i: '17', j: 1 }, { i: '19', j: 1 }, { i: '21', j: 1 }, { i: '23', j: 1 }, { i: '25', j: 1 }, { i: '27', j: 1 }, { i: '29', j: 1 }, { i: '31', j: 1 }, { i: '33', j: 1 }, { i: '35', j: 1 }, { i: '1', j: 2 }, { i: '3', j: 2 }, { i: '5', j: 2 }, { i: '7', j: 2 }, { i: '9', j: 2 }, { i: '11', j: 2 }, { i: '13', j: 2 }, { i: '15', j: 2 }, { i: '17', j: 2 }, { i: '19', j: 2 }, { i: '21', j: 2 }, { i: '23', j: 2 }, { i: '25', j: 2 }, { i: '27', j: 2 }, { i: '29', j: 2 }, { i: '31', j: 2 }, { i: '33', j: 2 }, { i: '35', j: 2 }, { i: '1', j: 3 }, { i: '3', j: 3 }, { i: '5', j: 3 }, { i: '7', j: 3 }, { i: '9', j: 3 }, { i: '11', j: 3 }, { i: '13', j: 3 }, { i: '15', j: 3 }, { i: '17', j: 3 }, { i: '19', j: 3 }, { i: '21', j: 3 }, { i: '23', j: 3 }, { i: '25', j: 3 }, { i: '27', j: 3 }, { i: '29', j: 3 }, { i: '31', j: 3 }, { i: '33', j: 3 }, { i: '35', j: 3 } ], css_id: 'tinytable_css_9o60iusff2yv4mw2u3oi',}, 
-          { positions: [ { i: '0', j: 1 }, { i: '0', j: 2 }, { i: '0', j: 3 } ], css_id: 'tinytable_css_xkggjqtqubauky7vmd9g',}, 
-          { positions: [ { i: '-1', j: 1 }, { i: '-1', j: 2 }, { i: '-1', j: 3 } ], css_id: 'tinytable_css_g6essbi0ow4hiwvil3tf',}, 
+          { positions: [ { i: '36', j: 1 }, { i: '36', j: 2 }, { i: '36', j: 3 } ], css_id: 'tinytable_css_9n8e51jdkugrkngt9q82',}, 
+          { positions: [ { i: '1', j: 1 }, { i: '3', j: 1 }, { i: '5', j: 1 }, { i: '7', j: 1 }, { i: '9', j: 1 }, { i: '11', j: 1 }, { i: '13', j: 1 }, { i: '15', j: 1 }, { i: '17', j: 1 }, { i: '19', j: 1 }, { i: '21', j: 1 }, { i: '23', j: 1 }, { i: '25', j: 1 }, { i: '27', j: 1 }, { i: '29', j: 1 }, { i: '31', j: 1 }, { i: '33', j: 1 }, { i: '35', j: 1 }, { i: '1', j: 2 }, { i: '3', j: 2 }, { i: '5', j: 2 }, { i: '7', j: 2 }, { i: '9', j: 2 }, { i: '11', j: 2 }, { i: '13', j: 2 }, { i: '15', j: 2 }, { i: '17', j: 2 }, { i: '19', j: 2 }, { i: '21', j: 2 }, { i: '23', j: 2 }, { i: '25', j: 2 }, { i: '27', j: 2 }, { i: '29', j: 2 }, { i: '31', j: 2 }, { i: '33', j: 2 }, { i: '35', j: 2 }, { i: '1', j: 3 }, { i: '3', j: 3 }, { i: '5', j: 3 }, { i: '7', j: 3 }, { i: '9', j: 3 }, { i: '11', j: 3 }, { i: '13', j: 3 }, { i: '15', j: 3 }, { i: '17', j: 3 }, { i: '19', j: 3 }, { i: '21', j: 3 }, { i: '23', j: 3 }, { i: '25', j: 3 }, { i: '27', j: 3 }, { i: '29', j: 3 }, { i: '31', j: 3 }, { i: '33', j: 3 }, { i: '35', j: 3 } ], css_id: 'tinytable_css_na1a3k2acnuphmusxcg6',}, 
+          { positions: [ { i: '0', j: 1 }, { i: '0', j: 2 }, { i: '0', j: 3 } ], css_id: 'tinytable_css_bgbb268vwkwxxmuxfczf',}, 
+          { positions: [ { i: '-1', j: 1 }, { i: '-1', j: 2 }, { i: '-1', j: 3 } ], css_id: 'tinytable_css_sv7xqhvgs4mzn06qjzxo',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  tableFns_5dbolea5m2vulelw7oq3.styleCell(cell.i, cell.j, group.css_id);
+                  tableFns_hvm3fio3vqez5vdvi3j5.styleCell(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -224,13 +228,13 @@ ul.task-list li input[type="checkbox"] {
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/vincentarelbundock/tinytable@main/inst/tinytable.css">
     <style>
     /* tinytable css entries after */
-    #tinytable_5dbolea5m2vulelw7oq3 td.tinytable_css_v7fdnsubnslrgqyspf40, #tinytable_5dbolea5m2vulelw7oq3 th.tinytable_css_v7fdnsubnslrgqyspf40 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%;  }
-    #tinytable_5dbolea5m2vulelw7oq3 td.tinytable_css_9o60iusff2yv4mw2u3oi, #tinytable_5dbolea5m2vulelw7oq3 th.tinytable_css_9o60iusff2yv4mw2u3oi { font-weight: bold; text-align: left; color: white; background-color: #003C71 }
-    #tinytable_5dbolea5m2vulelw7oq3 td.tinytable_css_xkggjqtqubauky7vmd9g, #tinytable_5dbolea5m2vulelw7oq3 th.tinytable_css_xkggjqtqubauky7vmd9g {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; font-style: italic }
-    #tinytable_5dbolea5m2vulelw7oq3 td.tinytable_css_g6essbi0ow4hiwvil3tf, #tinytable_5dbolea5m2vulelw7oq3 th.tinytable_css_g6essbi0ow4hiwvil3tf {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.03em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
+    #tinytable_hvm3fio3vqez5vdvi3j5 td.tinytable_css_9n8e51jdkugrkngt9q82, #tinytable_hvm3fio3vqez5vdvi3j5 th.tinytable_css_9n8e51jdkugrkngt9q82 {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.08em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%;  }
+    #tinytable_hvm3fio3vqez5vdvi3j5 td.tinytable_css_na1a3k2acnuphmusxcg6, #tinytable_hvm3fio3vqez5vdvi3j5 th.tinytable_css_na1a3k2acnuphmusxcg6 { font-weight: bold; text-align: left; color: white; background-color: #003C71 }
+    #tinytable_hvm3fio3vqez5vdvi3j5 td.tinytable_css_bgbb268vwkwxxmuxfczf, #tinytable_hvm3fio3vqez5vdvi3j5 th.tinytable_css_bgbb268vwkwxxmuxfczf {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 0; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.05em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.1em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; font-style: italic }
+    #tinytable_hvm3fio3vqez5vdvi3j5 td.tinytable_css_sv7xqhvgs4mzn06qjzxo, #tinytable_hvm3fio3vqez5vdvi3j5 th.tinytable_css_sv7xqhvgs4mzn06qjzxo {  position: relative; --border-bottom: 1; --border-left: 0; --border-right: 0; --border-top: 1; --line-color-bottom: var(--tt-line-color); --line-color-left: var(--tt-line-color); --line-color-right: var(--tt-line-color); --line-color-top: var(--tt-line-color); --line-width-bottom: 0.03em; --line-width-left: 0.1em; --line-width-right: 0.1em; --line-width-top: 0.08em; --line-type-bottom: solid; --line-type-left: solid; --line-type-right: solid; --line-type-top: solid; --trim-bottom-left: 0%; --trim-bottom-right: 0%; --trim-left-bottom: 0%; --trim-left-top: 0%; --trim-right-bottom: 0%; --trim-right-top: 0%; --trim-top-left: 0%; --trim-top-right: 0%; ; text-align: center }
     </style>
     <div class="container">
-      <table class="tinytable" id="tinytable_5dbolea5m2vulelw7oq3" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="tinytable" id="tinytable_hvm3fio3vqez5vdvi3j5" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         
         <thead>
 <tr>
@@ -401,7 +405,7 @@ ul.task-list li input[type="checkbox"] {
                 </tr>
                 <tr>
                   <td data-row="32" data-col="1">Daniel Cooley</td>
-                  <td data-row="32" data-col="2"></td>
+                  <td data-row="32" data-col="2">Boris Béranger</td>
                   <td data-row="32" data-col="3"></td>
                 </tr>
                 <tr>

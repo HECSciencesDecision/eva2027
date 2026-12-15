@@ -7,6 +7,8 @@ website:
   title: "EVA 2027 - HEC Montréal"
   site-url: https://eva2027.github.io
   description: "Extreme Value Analysis International Conference 2027 (15th edition) at HEC Montréal."
+  page-navigation: true
+  bread-crumbs: false
   navbar:
     pinned: true
     background: "#003C71"
@@ -18,7 +20,11 @@ website:
       - text: "Accommodation and travel"
         href: accommodation.qmd
       - text: "Program"
-        href: program.qmd
+        menu:
+          - text: "Overview"
+            href: program.qmd
+          - text: "Summer school"
+            href: summerschool.qmd 
       - text: "Data challenge"
         href: datachallenge.qmd
       - text: "Awards"
